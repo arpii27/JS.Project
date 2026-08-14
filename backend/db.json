@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "fullname": "Arpit",
+      "email": "prajapatiarpit5@gmail.com",
+      "password": "Arpit@123",
+      "id": 1
+    },
+    {
+      "fullname": "Karan ",
+      "email": "karanbisht@gmail.com",
+      "password": "1234567",
+      "id": 2
+    },
+    {
+      "fullname": "Harsh Verma",
+      "email": "karanbisht@gmail.com",
+      "password": "Karan@123",
+      "id": 3
+    }
+  ]
+}
