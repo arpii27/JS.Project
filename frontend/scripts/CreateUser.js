@@ -15,7 +15,7 @@ registerForm.addEventListener("submit" , async (e) => {
      console.log(newUSer);
 
      //!SEND NEWUSER TO DATABASE
-     await fetch("http://localhost:9000/users",{
+     await fetch("https://js-project-9gxf.onrender.com/users",{
       method : "POST",
       body : JSON.stringify(newUSer),
       headers :{

@@ -3,7 +3,7 @@ console.log(userContainer);
 
 async function getAllUsers(){
     try{
-       let resp = await fetch("http://localhost:9000/users");
+       let resp = await fetch("https://js-project-9gxf.onrender.com/users");
        let data = await resp.json();
        //console.log(data);
        displayUsers(data);

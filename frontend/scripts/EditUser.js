@@ -28,7 +28,7 @@ editForm.addEventListener("submit",async (e)=>{
         password:passwordInput.value,
       };
 
-      await fetch(`http://localhost:9000/users/${id}`, {
+      await fetch(`https://js-project-9gxf.onrender.com/users/${id}`, {
         method: "PUT",
         body:JSON.stringify(updatedData),
         headers:{
